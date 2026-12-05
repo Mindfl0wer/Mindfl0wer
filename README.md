@@ -5,7 +5,6 @@ I specialize in **low-level systems programming, backend development, quality as
 #### Featured Work
 * **[Space Complex (NES / 6502 Assembly)](https://github.com)** — Custom engine architecture, MMC3-to-MMC5 mapper migration, custom Screen Load scripting language (SLC), multi-phase boss AI state machines, custom pixel-art tilesets, and 7-channel chiptune soundtrack.
 * **[m1disasm Contributions](https://github.com)** — Reverse engineering, memory mapping, and disassembly documentation for *Metroid* (NES).
-* **[WBA2 (Java)](https://github.com)** — Backend/web application development project in Java.
 
 #### Tech Stack & Creative Tools
 * **Languages:** Java, C, C++, Python, JavaScript, PHP, Ruby on Rails, SQL, 6502 Assembly
